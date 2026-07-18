@@ -1,0 +1,6 @@
+{
+  "name": "DermAI Skin",
+  "description": "An AI-powered web application that helps detect skin diseases including Acne, Eczema, Psoriasis, and Ringworm from uploaded images, providing analysis, symptoms, precautions, and a prediction dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
